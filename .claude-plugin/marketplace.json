@@ -9,8 +9,10 @@
   "plugins": [
     {
       "name": "wilma",
-      "description": "Passive workspace maintenance for markdown workspaces. Auto-maintains FILE-INDEX.md and worklog.md via PostToolUse hooks. Skills for manual worklog entries, weekly activity reports, governance review, and full index rebuilds.",
+      "version": "1.0.0",
+      "description": "Keeps your markdown workspace organised automatically — file index and worklog stay current via zero-config PostToolUse hooks. Five skills for manual worklog entries, weekly activity reports, governance health checks, and full index rebuilds. Works with local and global plugin installations.",
       "category": "productivity",
+      "keywords": ["file-tracking", "worklog", "governance", "productivity"],
       "source": {
         "source": "url",
         "url": "https://github.com/BBDManus/wilma.git"
