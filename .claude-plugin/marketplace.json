@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bonkers",
+  "description": "Personal plugin marketplace — workspace tooling and productivity plugins by manus@bbd.co.za",
+  "owner": {
+    "name": "manus",
+    "email": "manus@bbd.co.za"
+  },
+  "plugins": [
+    {
+      "name": "workspace-housekeeping",
+      "description": "Passive workspace maintenance for markdown workspaces. Auto-maintains FILE-INDEX.md and worklog.md via PostToolUse hooks. Skills for manual worklog entries, weekly activity reports, governance review, and full index rebuilds.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/manus-bbd/workspace-housekeeping.git"
+      }
+    }
+  ]
+}
