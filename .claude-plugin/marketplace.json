@@ -8,13 +8,14 @@
   },
   "plugins": [
     {
-      "name": "workspace-housekeeping",
+      "name": "wilma",
       "description": "Passive workspace maintenance for markdown workspaces. Auto-maintains FILE-INDEX.md and worklog.md via PostToolUse hooks. Skills for manual worklog entries, weekly activity reports, governance review, and full index rebuilds.",
       "category": "productivity",
       "source": {
         "source": "url",
-        "url": "https://github.com/manus-bbd/workspace-housekeeping.git"
-      }
+        "url": "https://github.com/BBDManus/wilma.git"
+      },
+      "homepage": "https://github.com/BBDManus/wilma"
     }
   ]
 }
